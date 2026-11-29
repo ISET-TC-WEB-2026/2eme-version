@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toy store - Boutique</title>
+    <link rel="icon" href="icon.jpg">
+    <link rel="stylesheet" href="stylesheet.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img src="icon.jpg" alt="" id="icon"> <label class="ts">Toy Store</label>
+        <a href="index.html" class="b">accueil</a>
+        <a href="boutique.html" class="b">boutique</a>
+        <a href="index.html#a-propos" class="b">à propos</a>
+        <a href="index.html#contact" class="b">contact</a>
+        <a href="#cart" id="p" class="btn1">🛒 votre panier (<span id="headerCount">0</span>)</a>
+    </header>
+
+    <main>
+        <h1 id="h1">Notre boutique</h1>
+
+        <input id="search" placeholder="🔎 Rechercher un jouet...">
+        <select id="category">
+            <option>Tous</option>
+            <option>Puzzle</option>
+            <option>Construction</option>
+            <option>Société</option>
+        </select>
+
+        <div class="products-grid" id="products">
+            <div class="product-card" data-category="Puzzle" data-price="29.9">
+                <div class="age-badge">👶 4–6 ans</div>
+                <div class="product-image-container">🦁</div>
+                <div class="product-info">
+                    <span class="product-category">PUZZLE</span>
+                    <h3 class="product-title">Puzzle animaux</h3>
+                    <p class="product-desc">Un puzzle coloré de 48 pièces pour observer et assembler.</p>
+                    <div class="product-footer">
+                        <span class="product-price">29.900 dt</span>
+                        <button class="btn-ajouter">+ Ajouter</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="Puzzle" data-price="17.5">
+                <div class="age-badge">👶 0–3 ans</div>
+                <div class="product-image-container">🔢</div>
+                <div class="product-info">
+                    <span class="product-category">PUZZLE</span>
+                    <h3 class="product-title">Puzzle chiffres</h3>
+                    <p class="product-desc">Des pièces épaisses pour découvrir les formes et les nombres.</p>
+                    <div class="product-footer">
+                        <span class="product-price">17.500 dt</span>
+                        <button class="btn-ajouter">+ Ajouter</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="Construction" data-price="39">
+                <div class="age-badge">👶 4–6 ans</div>
+                <div class="product-image-container">🧱</div>
+                <div class="product-info">
+                    <span class="product-category">CONSTRUCTION</span>
+                    <h3 class="product-title">Blocs créatifs</h3>
+                    <p class="product-desc">Construis des tours, des maisons et tout ce que tu imagines.</p>
+                    <div class="product-footer">
+                        <span class="product-price">39.000 dt</span>
+                        <button class="btn-ajouter">+ Ajouter</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="Construction" data-price="49.9">
+                <div class="age-badge">👶 7–9 ans</div>
+                <div class="product-image-container">🚜</div>
+                <div class="product-info">
+                    <span class="product-category">CONSTRUCTION</span>
+                    <h3 class="product-title">Super chantier</h3>
+                    <p class="product-desc">Un kit de construction pour relever des défis plus complexes.</p>
+                    <div class="product-footer">
+                        <span class="product-price">49.900 dt</span>
+                        <button class="btn-ajouter">+ Ajouter</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="Société" data-price="22.9">
+                <div class="age-badge">👶 4–6 ans</div>
+                <div class="product-image-container">🃏</div>
+                <div class="product-info">
+                    <span class="product-category">SOCIÉTÉ</span>
+                    <h3 class="product-title">Jeu Mémo</h3>
+                    <p class="product-desc">Retrouve les paires et entraîne ta mémoire en famille.</p>
+                    <div class="product-footer">
+                        <span class="product-price">22.900 dt</span>
+                        <button class="btn-ajouter">+ Ajouter</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="Société" data-price="33.5">
+                <div class="age-badge">👶 7–9 ans</div>
+                <div class="product-image-container">🎲</div>
+                <div class="product-info">
+                    <span class="product-category">SOCIÉTÉ</span>
+                    <h3 class="product-title">Jeu des familles</h3>
+                    <p class="product-desc">Un jeu convivial pour apprendre à jouer à tour de rôle.</p>
+                    <div class="product-footer">
+                        <span class="product-price">33.500 dt</span>
+                        <button class="btn-ajouter">+ Ajouter</button>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card" data-category="Société" data-price="19.9">
+    <div class="age-badge">👶 4–6 ans</div>
+    <div class="product-image-container">🔤</div>
+    <div class="product-info">
+        <span class="product-category">ÉDUCATIF</span>
+        <h3 class="product-title">Alphabet amusant</h3>
+        <p class="product-desc">Un jeu pour découvrir les lettres et apprendre l'alphabet en s'amusant.</p>
+        <div class="product-footer">
+            <span class="product-price">19.900 dt</span>
+            <button class="btn-ajouter">+ Ajouter</button>
+        </div>
+    </div>
+</div>
+
+<div class="product-card" data-category="Société" data-price="25">
+    <div class="age-badge">👶 7–9 ans</div>
+    <div class="product-image-container">🔢</div>
+    <div class="product-info">
+        <span class="product-category">ÉDUCATIF</span>
+        <h3 class="product-title">Mathématiques</h3>
+        <p class="product-desc">Un jeu pour apprendre à compter et résoudre des calculs simples.</p>
+        <div class="product-footer">
+            <span class="product-price">25.000 dt</span>
+            <button class="btn-ajouter">+ Ajouter</button>
+        </div>
+    </div>
+        </div>
+        </div>
+        
+
+        <div id="cart">
+    <h2>🛒 Panier (<span id="count">0</span>)</h2>
+
+    <ul id="list"></ul>
+
+    <strong>Total : <span id="total">0.000</span> dt</strong>
+
+    <br><br>
+
+    <button id="orderBtn">Commander ✅</button>
+
+    <form id="orderForm">
+        <h3>Vos informations</h3>
+
+        <input id="name" type="text" placeholder="Nom et prénom" required>
+
+        <input id="email" type="email" placeholder="Adresse e-mail" required>
+
+        <input id="phone" type="tel" placeholder="Téléphone (8 chiffres)"
+               pattern="[0-9]{8}" required>
+
+        <textarea id="address" placeholder="Adresse de livraison" required></textarea>
+
+        <h3>Mode de livraison</h3>
+
+        <select id="delivery" required>
+            <option value="">Choisir le mode de livraison</option>
+            <option value="Domicile">Livraison à domicile</option>
+            <option value="Magasin">Retrait en magasin</option>
+        </select>
+
+        <h3>Mode de paiement</h3>
+
+        <select id="payment" required>
+            <option value="">Choisir le mode de paiement</option>
+            <option value="Espèces">Paiement à la livraison</option>
+            <option value="Carte">Carte bancaire fictive</option>
+        </select>
+
+        <br><br>
+
+        <button type="submit">Envoyer la commande 📨</button>
+    </form>
+
+    <div id="message"></div>
+</div>
+    </main>
+
+    <footer id="contact">
+        <div>
+        Toy store <p>Des jeux pour grandir en s’amusant.</p></div>
+        <div>contact <p>toystore@gmail.com <br>
+        &copy; 2026 toystore</p></div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
